@@ -1,4 +1,4 @@
-scratch-gui modified for use in [TurboWarp](https://turbowarp.org/)
+scratch-gui modified for use in [TurboWarp](https://turbowarp.org/) then [ChocolateBlocks](https://ChocolateBlocks-Main.github.io/Chocolate-Gui)
 
 ## Setup
 
